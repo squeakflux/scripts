@@ -8,9 +8,10 @@ echo "=========================================="
 # INFO: install packages
 sudo pacman -S paru
 paru -S upd72020x-fw aic94xx-firmware wd719x-firmware
-sudo pacman -S brave-origin-bin gimp python-pipx python-pip neovim uv nodejs npm rustup yarn curl mtr tree nmap ripgrep zsh-autocomplete  zsh-autosuggestions  zsh-history-substring-search  zsh-syntax-highlighting zsh-completions krita kseexpr kimageformats python-pyqt6 steam discord ttf-cascadia-mono-nerd  ttf-noto-nerd  noto-fonts-cjk noto-fonts-emoji
+sudo pacman -S brave-origin-bin git gimp python-pipx python-pip neovim uv nodejs npm rustup yarn curl mtr tree nmap ripgrep zsh-autocomplete  zsh-autosuggestions  zsh-history-substring-search  zsh-syntax-highlighting zsh-completions krita kseexpr kimageformats python-pyqt6 steam discord ttf-cascadia-mono-nerd  ttf-noto-nerd  noto-fonts-cjk noto-fonts-emoji
 paru -S fzf-tab-git
 pipx install --backend=pip yewtube
+git clone --depth 1 https://github.com/squeakflux/neovim-dotfiles.git ~/.config/nvim && nvim
 
 # INFO: download,install and configure unbound dns server
 curl https://raw.githubusercontent.com/squeakflux/scripts/refs/heads/master/unbound-autoconfig.sh -o unbound-autoconfig.sh
