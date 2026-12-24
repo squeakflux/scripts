@@ -23,6 +23,7 @@ sudo chattr +i /etc/resolv.conf
 # INFO: download zsh config and set default shell 
 curl -fL https://raw.githubusercontent.com/squeakflux/scripts/refs/heads/master/zshrc     -o  "$HOME/.zshrc"
 chsh -s "$(command -v zsh)"
+mkdir -p "${HOME}/.config/zsh"
 zsh -c '
 pipx ensurepath
 mkdir -p "${HOME}/.npm-global"
